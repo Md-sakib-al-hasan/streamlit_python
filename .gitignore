@@ -1,0 +1,20 @@
+# Virtual Environment
+streamlit/
+env/
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Streamlit config (if any)
+.streamlit/
+
+# macOS DS_Store
+.DS_Store
